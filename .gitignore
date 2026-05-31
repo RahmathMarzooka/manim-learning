@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+media/
+videos/
+images/
+Tex/
+
+venv/
+.env
+
+.DS_Store
